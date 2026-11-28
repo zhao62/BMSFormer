@@ -17,8 +17,6 @@
 
 > *Copyright & License Notice: This is the author's accepted manuscript of an article published in Energy, Vol. 313, 134030 (2024), available online at https://doi.org/10.1016/j.energy.2024.134030. Shared for non-commercial personal academic access under a [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.*
 
-> **Code & Data Availability Statement:** Source code is not publicly hosted in this repository. All evaluations in the paper are conducted on three widely used public lithium-ion battery aging datasets (**Oxford**, **NASA**, and **CALCE**). This page provides the freely accessible Accepted Manuscript and methodological overview for academic reference.
-
 ---
 
 ## 🔍 Research Problem: Accuracy–Efficiency–Stability Trade-off in BMS
