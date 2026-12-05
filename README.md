@@ -35,7 +35,7 @@ Accurate online **State-of-Health (SOH)** estimation is essential for safe **Bat
 
 ---
 
-## 🧠 Methodology Overview (BMSFormer)
+## ⚙️ Methodology Overview (BMSFormer)
 
 <p align="center">
   <img src="fig4.png" alt="Fig. 4. Framework of BMSFormer" width="90%">
