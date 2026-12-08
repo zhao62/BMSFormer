@@ -97,6 +97,8 @@ If you find this framework or paper helpful for your research, please consider c
 
 For academic inquiries or full-text PDF requests for personal, non-commercial academic use, please feel free to contact the corresponding author: Minghang Zhao (`zhaomh@hit.edu.cn`). I am always happy to share a personal copy.
 
+* **Google Scholar:** [Minghang Zhao's Google Scholar](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
+
 ---
 
 **Topics:** `Battery SOH Estimation` · `Lithium-Ion Battery` · `BMS` · `Lightweight Transformer` · `Linear Attention` · `Depthwise Separable Convolution` · `Time Series` · `PHM`
